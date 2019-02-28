@@ -1,6 +1,6 @@
 # EDMC-Canonn
 
-The EDMC-Canonn plugin will help you keep up to date with Canonn News, direct you to things of interest in the game and will cature data that will enable us to catalogue the mysteries of the Galaxy.
+The EDMC-Canonn plugin will help you keep up to date with Canonn News, direct you to things of interest in the game and will capture data that will enable us to catalogue the mysteries of the Galaxy.
 
 Data captured through the plugin will be made available from our database and API as well as displayed on charts and galaxy maps. 
 
