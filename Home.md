@@ -13,7 +13,7 @@ Load the application and go to the plugins tab of the settings screen. This will
 
 ![EDMC Settings Plugins Tab](https://i.imgur.com/3yxKUnO.png)
 
-Download the Source Code zip file for [the latest release](https://github.com/canonn-science/EDMC-Canonn/releases) and extract the folder into the plugins directory..
+Download the Source Code zip file for [the latest release](https://github.com/canonn-science/EDMC-Canonn/releases/latest) and extract the folder into the plugins directory..
 
 Restart EDMC
 
