@@ -17,6 +17,8 @@ Download the Source Code zip file for [the latest release](https://github.com/ca
 
 Restart EDMC
 
+After restarting we recommend that you go and edit you settings before using the plugin.
+
 ## Settings
 
 In the Canonn tab of the EDMC Settings page you will be able to configure various settings related to the plugin
@@ -28,7 +30,7 @@ In the Canonn tab of the EDMC Settings page you will be able to configure variou
 ### News Settings
 * **Hide Canonn News**: Hide the Canonn News from the user interface
 ### Release Settings
-* **Auto Update This Plugin**: With this set the plugin will automatically download and install each new release. All you will need to do is restart EDMC for it to take effect
+* **Auto Update This Plugin**: With this set the plugin will automatically download and install each new release. All you will need to do is restart EDMC for it to take effect. We understand if you don't want the software to update itself automatically but would prefer you to automatically update.
 * **Remove Backup**: By default the plugin will keep a backup of the old release when it upgrades. With this option set it will delete it.
 * **Stop Talking to Me**: If this option is not set then at certain times you may be contacted to remind you to restart or upgrade. We also hope to provide in game release notes when appropriate. 
 ### Patrol Settings
