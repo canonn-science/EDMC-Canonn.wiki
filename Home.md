@@ -21,7 +21,7 @@ Restart EDMC
 
 In the Canonn tab of the EDMC Settings page you will be able to configure various settings related to the plugin
 
-![Canonn Plugin Settings](https://i.imgur.com/sm8zNTL.png)
+![Canonn Plugin Settings](https://i.imgur.com/LbetOdp.png)
 
 ### News Settings
 * **Hide Canonn News**: Hide the Canonn News from the user interface
