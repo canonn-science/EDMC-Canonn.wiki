@@ -16,7 +16,7 @@ The green arrow to the right of the patrol will allow you to skip the system cur
 
 If the patrol doesnt change when you click on the left button, then that means that it is the closest patrol to your current position.
 
-The plugin will remember which patrols you have skipped between sessions with the exception of BGS Patrols and Ship Locations
+The plugin will remember which patrols you have skipped between sessions with the exception of BGS Patrols and Ship Locations which are only remembered for the duration of the session.
 
 ### Canonn Patrols
 
@@ -42,6 +42,6 @@ BGS can be turned off in the settings page.
 
 ### Ship Locations
 
-This is not a patrol as such, but it can show you where your nearest shipyard is located. It gets the ship location data from the frontier servers so don't blame us if it isn't accurate.
+This is not a patrol as such, but it can show you where your nearest shipyard is located. It gets the ship location data from the frontier servers so don't blame us if it isn't accurate. Also you normally need to be docked to fetch the data from the frontier server but you can also click the update button at the bottom of EDMC
 
-THis can be turned off in the settings page. 
+Ship locations can be turned off in the settings page. 
