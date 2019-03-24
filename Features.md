@@ -32,7 +32,16 @@ You will need to set up a spreadheet with the following columns
 * Url: You can use the {CMDR} placeholder and we will fill in the commander name
 * Event: This needs to be an event that will trigger the completion of a patrol in json format eg {"event": "FSSAllBodiesFound"}
 
+Canonn Patrols can be turned off.
+
 ### BGS Patrols
+
+BGS Patrols show you where the nearest system with Canonn influence is located. If you find yourself nearby please drop in and sell your exploration data or run some missions. If the system has not been updated in a while, please jump in so that we can get up to date BGS data.
+
+BGS can be turned off in the settings page. 
 
 ### Ship Locations
 
+This is not a patrol as such, but it can show you where your nearest shipyard is located. It gets the ship location data from the frontier servers so don't blame us if it isn't accurate.
+
+THis can be turned off in the settings page. 
