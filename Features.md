@@ -40,8 +40,18 @@ BGS Patrols show you where the nearest system with Canonn influence is located. 
 
 BGS can be turned off in the settings page. 
 
-### Ship Locations
+### Codex Icons
 
-This is not a patrol as such, but it can show you where your nearest shipyard is located. It gets the ship location data from the frontier servers so don't blame us if it isn't accurate. Also you normally need to be docked to fetch the data from the frontier server but you can also click the update button at the bottom of EDMC
+When you begin a hyperspace jump the plugin will check the database for sites of interest during the jump and will display icon representing the different kinds of things you should see in system. Hover over the icon to see what things can be found on which bodies. It will also show you how many bodies remain to be scanned in EDSM if the system hasn't been fully scanned. 
 
-Ship locations can be turned off in the settings page. 
+### Canonn Capture
+The canonn capture system is a text command that can be send in the communication window of the game to store your current status.json in our database. The main use case for this is for surveys where you want to capture lat/long and/or heading data for particular landmarks. It also captures system, coordinate and body if appropriate
+
+examples:
+
+Sending "canonn capture" on its own will just store the status.json with no comments
+Sending "canonn capture some text" will store the status.json with the comment "some text"
+
+You can also specify some keywords and an site id following the "canonn capture" command.
+
+Sending "canonn capture biology 1 some text" will store the status.json with the category "biology" and the site id. It will also store the comment "some text" 
