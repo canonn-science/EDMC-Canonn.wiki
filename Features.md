@@ -55,3 +55,5 @@ Sending "canonn capture some text" will store the status.json with the comment "
 You can also specify some keywords and an site id following the "canonn capture" command.
 
 Sending "canonn capture biology 1 some text" will store the status.json with the category "biology" and the site id. It will also store the comment "some text" 
+
+The data will be loaded into spreadsheets at some point in the near future.
