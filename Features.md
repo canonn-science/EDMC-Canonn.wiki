@@ -23,16 +23,16 @@ The plugin will listen for commands when you send text through the in game messa
 
 examples:
 
-nearest vista genomics
-nearest cartographics
-nearest repair
-nearest black market
+* nearest vista genomics
+* nearest cartographics
+* nearest repair
+* nearest black market
 
-nearest federation allegiance
-nearest Thargoid allegience
+* nearest federation allegiance
+* nearest Thargoid allegience
 
-nearest high tech economy
-nearest rescue economy 
+* nearest high tech economy
+* nearest rescue economy 
 
 ### Canonn Patrols
 
