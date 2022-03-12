@@ -9,14 +9,30 @@ Even with no visible user interface features you will still be helping Canonn to
 ## Canonn News
 By default the user interface cycles through the last 9 news headlines from the canonn website. The news list is updated hourly. If you want to cycle through the news items faster then you can just click on "Canonn:" and it will display the next news item. You can click on the title to launch the website and view the news item.
 
-## Patrol:
-The Canonn patrol displays a nearby system of interest. Clicking on the patrol system name will take you to the EDSM page for the system. Clicking on the patrol description will take you to a web page specified by the patrol. This will often be a web form to fill in.
+## POI:
+The Canonn POI displays a nearby system of interest. Clicking on the patrol system name will take you to the EDSM page for the system. Clicking on the patrol description will take you to a web page specified by the patrol. This will often be a web form to fill in.
 
 The green arrow to the right of the patrol will allow you to skip the system currently displayed and will show you the next on the list. Patrols that you have skipped will not be shown to you again unless you click on the left arrow.
 
 If the patrol doesnt change when you click on the left button, then that means that it is the closest patrol to your current position.
 
 The plugin will remember which patrols you have skipped between sessions with the exception of BGS Patrols and Ship Locations which are only remembered for the duration of the session.
+
+### Text Search
+The plugin will listen for commands when you send text through the in game message box. These will allow you to search for things of interest such as station services, system allegiance, and station economy. The search results will be displayed in the POI section of the window until you next jump. right clicking on the system name will allow you to copy to the clipboard.
+
+examples:
+
+nearest vista genomics
+nearest cartographics
+nearest repair
+nearest black market
+
+nearest federation allegiance
+nearest Thargoid allegience
+
+nearest high tech economy
+nearest rescue economy 
 
 ### Canonn Patrols
 
