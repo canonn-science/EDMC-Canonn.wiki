@@ -29,7 +29,7 @@ examples:
 * nearest black market
 
 * nearest federation allegiance
-* nearest Thargoid allegience
+* nearest Thargoid allegiance
 
 * nearest high tech economy
 * nearest rescue economy 
